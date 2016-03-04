@@ -10,7 +10,7 @@
 * Contrôle fiscal
     * l’intégrité des données relatives aux opérations commerciales, de l’enregistrement jusqu’à l’expiration de la période de conservation exigée par la règlementation en vigueur 
     * le stockage électronique des détails afférents aux transactions, y compris les éventuels changements 
-    * l’accès rapide aux pièces justificatives (ticket de caisse, factures) en cas de contrôle fiscal 
+    * l’accès rapide aux pièces justificatives (tickets de caisse, factures) en cas de contrôle fiscal 
     * la production d’un ticket de caisse concernant toutes les informations requises  dont la date et l’heure d’édition, le numéro d’ordre dont la série doit être continue, la dénomination sociale, le libellé des produits livrés, le montant de la taxe et l’identification de la caisse 
     * l’établissement de la bande Z 
     * la mise en place d’un système de sécurité empêchant la modification ou la détérioration des données conservées
