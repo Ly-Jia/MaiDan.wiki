@@ -1,4 +1,5 @@
 **[[LOI n°2013-1117 du 6 décembre 2013 - Article 20 | https://www.legifrance.gouv.fr/eli/loi/2013/12/6/2013-1117/jo/article_20]]**
+
 **[[LOI n° 2015-1785 du 29 décembre 2015 de finances pour 2016 - Article 88 | https://www.legifrance.gouv.fr/affichTexteArticle.do?idArticle=JORFARTI000031732968&categorieLien=id&cidTexte=JORFTEXT000031732865 ]]**
 
 « 27° Concepteurs et éditeurs de logiciels de comptabilité ou de caisse
