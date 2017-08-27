@@ -1,5 +1,5 @@
 **[[LOI n°2013-1117 du 6 décembre 2013 - Article 20 | https://www.legifrance.gouv.fr/eli/loi/2013/12/6/2013-1117/jo/article_20]]**
-
+**[[LOI n° 2015-1785 du 29 décembre 2015 de finances pour 2016 - Article 88 | https://www.legifrance.gouv.fr/affichTexteArticle.do?idArticle=JORFARTI000031732968&categorieLien=id&cidTexte=JORFTEXT000031732865 ]]**
 
 « 27° Concepteurs et éditeurs de logiciels de comptabilité ou de caisse
 « Art. L. 96 J.-Les entreprises ou les opérateurs qui conçoivent ou éditent des logiciels de comptabilité, de gestion ou des systèmes de caisse ou interviennent techniquement sur les fonctionnalités de ces produits affectant, directement ou indirectement, la tenue des écritures mentionnées au 1° de l'article 1743 du code général des impôts sont tenus de présenter à l'administration fiscale, sur sa demande, tous codes, données, traitements ou documentation qui s'y rattachent. » ;
